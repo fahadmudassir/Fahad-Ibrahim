@@ -13,4 +13,5 @@
 ---
 ## 🌐 Connect with Me
 - [LinkedIn](https://www.linkedin.com/in/fahad-ibrahim-mohammad-8b7335368/)  
+- [Instagram](https://www.instagram.com/fahad_mudassir?igsh=eXFhOTQ5YzNuempy)  
 - 📧 Email: fahedibrahimibrahim3@gmail.com  
