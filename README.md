@@ -1,6 +1,6 @@
 # Hi 👋, I'm Mohammad Fahad Ibrahim  
 
-🎯 Aspiring Data Analyst | 📊 Business & Financial Enthusiast | 💻 Tech Explorer  
+📊 Aspiring Data Analyst | 📈 Business & Financial Analyst Enthusiast | 💡 Tech Explorer
 
 ---
 
